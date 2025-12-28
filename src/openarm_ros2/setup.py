@@ -4,36 +4,45 @@ from glob import glob
 
 package_name = 'openarm_ros2'
 
-# 收集模型文件
-def collect_model_files():
-    model_files = []
+def collect_data_files():
+    data_files = []
     
-    # 添加XML文件
-    xml_files = glob('openarm_mujoco_models/*.xml')
-    for xml_file in xml_files:
-        rel_path = os.path.relpath(xml_file, '.')
-        model_files.append((os.path.join('share', package_name, 'models'), [rel_path]))
+    # 基本文件
+    data_files.append(('share/ament_index/resource_index/packages', ['resource/' + package_name]))
+    data_files.append(('share/' + package_name, ['package.xml']))
+    # URDF文件
+    urdf_files = glob('models/urdf/*.urdf')
+    if urdf_files:
+        data_files.append((f'share/{package_name}/models/urdf', urdf_files))
     
-    # 添加mesh文件
-    mesh_files = glob('openarm_mujoco_models/meshes/**/*', recursive=True)
-    for mesh_file in mesh_files:
-        if os.path.isfile(mesh_file):
-            rel_path = os.path.relpath(mesh_file, '.')
-            install_dir = os.path.join('share', package_name, 'models', os.path.dirname(rel_path))
-            model_files.append((install_dir, [rel_path]))
+    # MuJoCo模型文件
+    mujoco_files = []
+    for root, dirs, files in os.walk('openarm_mujoco_models'):
+        for file in files:
+            if file.endswith('.xml') or file.endswith('.stl') or file.endswith('.obj'):
+                file_path = os.path.join(root, file)
+                # 计算安装路径
+                rel_path = os.path.relpath(file_path, 'openarm_mujoco_models')
+                install_path = os.path.join('share', package_name, 'models', os.path.dirname(rel_path))
+                data_files.append((install_path, [file_path]))
     
-    return model_files
+    # 只复制必要的配置文件（不要复制整个目录）
+    config_files = glob('config/*.yaml')
+    if config_files:
+        data_files.append((f'share/{package_name}/config', config_files))
+    
+    # launch文件
+    launch_files = glob('launch/*.launch.py')
+    if launch_files:
+        data_files.append((f'share/{package_name}/launch', launch_files))
+    
+    return data_files
 
 setup(
     name=package_name,
     version='1.0.0',
     packages=[package_name],
-    data_files=[
-        ('share/ament_index/resource_index/packages',
-            ['resource/' + package_name]),
-        ('share/' + package_name, ['package.xml']),
-        *collect_model_files(),
-    ],
+    data_files=collect_data_files(),
     install_requires=['setuptools'],
     zip_safe=False,
     maintainer='liu',

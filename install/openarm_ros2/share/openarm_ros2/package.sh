@@ -81,7 +81,6 @@ _colcon_package_sh_source_script() {
 _colcon_package_sh_source_script "$COLCON_CURRENT_PREFIX/share/openarm_ros2/hook/path.sh"
 _colcon_package_sh_source_script "$COLCON_CURRENT_PREFIX/share/openarm_ros2/hook/pythonpath.sh"
 _colcon_package_sh_source_script "$COLCON_CURRENT_PREFIX/share/openarm_ros2/hook/pythonscriptspath.sh"
-_colcon_package_sh_source_script "$COLCON_CURRENT_PREFIX/share/openarm_ros2/hook/ament_prefix_path.sh"
 _colcon_package_sh_source_script "$COLCON_CURRENT_PREFIX/../../build/openarm_ros2/share/openarm_ros2/hook/pythonpath_develop.sh"
 
 unset _colcon_package_sh_source_script

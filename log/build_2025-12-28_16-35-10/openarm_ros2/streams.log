@@ -1,0 +1,22 @@
+[0.886s] Invoking command in '/home/liu/openarm_ros2_ws/build/openarm_ros2': PYTHONPATH=/home/liu/openarm_ros2_ws/build/openarm_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/liu/openarm_ros2_ws/install/openarm_ros2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/liu/openarm_ros2_ws/build/openarm_ros2/build --no-deps symlink_data
+[1.191s] running develop
+[1.393s] running egg_info
+[1.405s] writing openarm_ros2.egg-info/PKG-INFO
+[1.405s] writing dependency_links to openarm_ros2.egg-info/dependency_links.txt
+[1.406s] writing entry points to openarm_ros2.egg-info/entry_points.txt
+[1.406s] writing requirements to openarm_ros2.egg-info/requires.txt
+[1.406s] writing top-level names to openarm_ros2.egg-info/top_level.txt
+[1.432s] reading manifest file 'openarm_ros2.egg-info/SOURCES.txt'
+[1.434s] writing manifest file 'openarm_ros2.egg-info/SOURCES.txt'
+[1.448s] running build_ext
+[1.448s] Creating /home/liu/openarm_ros2_ws/install/openarm_ros2/lib/python3.10/site-packages/openarm-ros2.egg-link (link to .)
+[1.449s] Installing camera_detector script to /home/liu/openarm_ros2_ws/install/openarm_ros2/bin
+[1.449s] Installing joint_recorder script to /home/liu/openarm_ros2_ws/install/openarm_ros2/bin
+[1.449s] Installing mujoco_player script to /home/liu/openarm_ros2_ws/install/openarm_ros2/bin
+[1.449s] Installing mujoco_player_with_camera script to /home/liu/openarm_ros2_ws/install/openarm_ros2/bin
+[1.449s] 
+[1.449s] Installed /home/liu/openarm_ros2_ws/build/openarm_ros2
+[1.449s] running symlink_data
+[1.450s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/urdf
+[1.450s] error: can't copy '/home/liu/openarm_ros2_ws/build/openarm_ros2/urdf/robot': doesn't exist or not a regular file
+[1.484s] Invoked command in '/home/liu/openarm_ros2_ws/build/openarm_ros2' returned '1': PYTHONPATH=/home/liu/openarm_ros2_ws/build/openarm_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/liu/openarm_ros2_ws/install/openarm_ros2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/liu/openarm_ros2_ws/build/openarm_ros2/build --no-deps symlink_data
