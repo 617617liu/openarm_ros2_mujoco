@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: openarm-ros2
+Version: 1.0.0
+Summary: OpenArm ROS2 package with MuJoCo simulation
+Maintainer: liu
+Maintainer-email: liu@example.com
+License: Apache-2.0

@@ -1,0 +1,43 @@
+<mujoco model="openarm_bimanual scene">
+<include file="openarm_bimanual.xml"/>
+<statistic center="0 0 0.43" extent=".85" meansize="0.05"/>
+<visual>
+<headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0 0 0"/>
+<rgba haze="0.15 0.25 0.35 1"/>
+<global azimuth="160" elevation="-10"/>
+<quality shadowsize="8192"/>
+</visual>
+<asset>
+<texture type="skybox" builtin="gradient" rgb1="0.3 0.5 0.7" rgb2="0 0 0" width="512" height="3072"/>
+<texture type="2d" name="groundplane" builtin="checker" mark="edge" rgb1="0.2 0.3 0.4" rgb2="0.1 0.2 0.3" markrgb="0.8 0.8 0.8" width="300" height="300"/>
+<material name="groundplane" texture="groundplane" texuniform="true" texrepeat="5 5" reflectance="0.2"/>
+</asset>
+<worldbody>
+<light pos="0 0 1.5" dir="0 0 -1" directional="true"/>
+<geom name="floor" size="0 0 0.05" type="plane" material="groundplane"/>
+<!--  添加桌子  -->
+<body name="table" pos="0.5 0 0.3" euler="0 0 1.57">
+<!--  桌面：横向放置，尺寸为0.8x1.2米（x方向0.4，y方向0.6）  -->
+<geom name="table_top" type="box" size="0.4 0.4 0.02" pos="0 0 0.02" rgba="0.8 0.8 0.8 1"/>
+<!--  桌腿：基于新尺寸计算的位置  -->
+<geom name="table_leg1" type="box" size="0.02 0.02 0.15" pos="-0.38 -0.38 -0.15" rgba="0.6 0.6 0.6 1"/>
+<geom name="table_leg2" type="box" size="0.02 0.02 0.15" pos="-0.38 0.38 -0.15" rgba="0.6 0.6 0.6 1"/>
+<geom name="table_leg3" type="box" size="0.02 0.02 0.15" pos="0.38 -0.38 -0.15" rgba="0.6 0.6 0.6 1"/>
+<geom name="table_leg4" type="box" size="0.02 0.02 0.15" pos="0.38 0.38 -0.15" rgba="0.6 0.6 0.6 1"/>
+</body>
+<body name="apple" pos="0.2 0 0.35">
+<joint type="free"/>
+<geom name="apple_geom" type="sphere" size="0.03" rgba="1 0 0 1"          mass="0.1" condim="3" friction="1 0.05 0.001" material="collision_material"/>
+</body>
+<body name="camera_link" pos="0.6 0 1.2" euler="0 0 0">
+            <camera name="rgb_camera" mode="fixed" fovy="45"/>
+        </body>
+
+<site name="x" type="capsule" fromto="0 0 0 0.5 0 0" size="0.005" rgba="1 0 0 1"/>
+<site name="y" type="capsule" fromto="0 0 0 0 0.5 0" size="0.005" rgba="0 1 0 1"/>
+<site name="z" type="capsule" fromto="0 0 0 0 0 1.0" size="0.005" rgba="0 0 1 1"/>
+</worldbody>
+<sensor>
+        <framepos name="apple_pos_truth" objtype="body" objname="apple"/>
+    </sensor>
+</mujoco>

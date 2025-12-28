@@ -1,0 +1,5 @@
+[console_scripts]
+camera_detector = openarm_ros2.arm_recorder.camera_detector:main
+joint_recorder = openarm_ros2.arm_recorder.joint_recorder:main
+mujoco_player = openarm_ros2.arm_recorder.mujoco_player:main
+mujoco_player_with_camera = openarm_ros2.arm_recorder.mujoco_player_with_camera:main
