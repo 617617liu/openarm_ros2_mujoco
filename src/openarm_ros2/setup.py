@@ -10,6 +10,14 @@ def collect_data_files():
     # 基本文件
     data_files.append(('share/ament_index/resource_index/packages', ['resource/' + package_name]))
     data_files.append(('share/' + package_name, ['package.xml']))
+    
+    # 数据文件（轨迹示例）
+    data_dir = 'data'
+    if os.path.exists(data_dir):
+        data_files.append((f'share/{package_name}/data', 
+                          [os.path.join(data_dir, f) for f in os.listdir(data_dir) 
+                           if os.path.isfile(os.path.join(data_dir, f))]))
+    
     # URDF文件
     urdf_files = glob('models/urdf/*.urdf')
     if urdf_files:
@@ -37,7 +45,6 @@ def collect_data_files():
         data_files.append((f'share/{package_name}/launch', launch_files))
     
     return data_files
-
 setup(
     name=package_name,
     version='1.0.0',
@@ -56,6 +63,7 @@ setup(
             'mujoco_player = openarm_ros2.arm_recorder.mujoco_player:main',
             'mujoco_player_with_camera = openarm_ros2.arm_recorder.mujoco_player_with_camera:main',
             'camera_detector = openarm_ros2.arm_recorder.camera_detector:main',
+            'gripper_controller = openarm_ros2.arm_recorder.gripper_controller:main',
         ],
     },
 )

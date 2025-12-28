@@ -1,0 +1,97 @@
+[0.836s] Invoking command in '/home/liu/openarm_ros2_ws/build/openarm_ros2': PYTHONPATH=/home/liu/openarm_ros2_ws/build/openarm_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/liu/openarm_ros2_ws/install/openarm_ros2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/liu/openarm_ros2_ws/build/openarm_ros2/build --no-deps symlink_data
+[1.149s] running develop
+[1.353s] running egg_info
+[1.353s] creating openarm_ros2.egg-info
+[1.365s] writing openarm_ros2.egg-info/PKG-INFO
+[1.365s] writing dependency_links to openarm_ros2.egg-info/dependency_links.txt
+[1.365s] writing entry points to openarm_ros2.egg-info/entry_points.txt
+[1.366s] writing requirements to openarm_ros2.egg-info/requires.txt
+[1.366s] writing top-level names to openarm_ros2.egg-info/top_level.txt
+[1.366s] writing manifest file 'openarm_ros2.egg-info/SOURCES.txt'
+[1.392s] reading manifest file 'openarm_ros2.egg-info/SOURCES.txt'
+[1.393s] writing manifest file 'openarm_ros2.egg-info/SOURCES.txt'
+[1.406s] running build_ext
+[1.407s] Creating /home/liu/openarm_ros2_ws/install/openarm_ros2/lib/python3.10/site-packages/openarm-ros2.egg-link (link to .)
+[1.407s] Installing camera_detector script to /home/liu/openarm_ros2_ws/install/openarm_ros2/bin
+[1.407s] Installing gripper_controller script to /home/liu/openarm_ros2_ws/install/openarm_ros2/bin
+[1.407s] Installing joint_recorder script to /home/liu/openarm_ros2_ws/install/openarm_ros2/bin
+[1.407s] Installing mujoco_player script to /home/liu/openarm_ros2_ws/install/openarm_ros2/bin
+[1.408s] Installing mujoco_player_with_camera script to /home/liu/openarm_ros2_ws/install/openarm_ros2/bin
+[1.408s] 
+[1.408s] Installed /home/liu/openarm_ros2_ws/build/openarm_ros2
+[1.408s] running symlink_data
+[1.408s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share
+[1.408s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/ament_index
+[1.408s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/ament_index/resource_index
+[1.408s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/ament_index/resource_index/packages
+[1.408s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/resource/openarm_ros2 -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/ament_index/resource_index/packages
+[1.408s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2
+[1.409s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/package.xml -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2
+[1.409s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/data
+[1.409s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/data/arm_trajectory_example.json -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/data
+[1.409s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models
+[1.409s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/scene.xml -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/
+[1.409s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/openarm_bimanual.xml -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/
+[1.409s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/openarm.xml -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/
+[1.409s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes
+[1.409s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/collision
+[1.409s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/collision/gripper
+[1.409s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/collision/gripper/hand.stl -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/collision/gripper
+[1.410s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/collision/gripper/finger.stl -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/collision/gripper
+[1.410s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/collision/body
+[1.410s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/collision/body/body_link0.stl -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/collision/body
+[1.410s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/collision/arm
+[1.410s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/collision/arm/link3.stl -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/collision/arm
+[1.410s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/collision/arm/link6.stl -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/collision/arm
+[1.410s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/collision/arm/link4.stl -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/collision/arm
+[1.410s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/collision/arm/link7.stl -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/collision/arm
+[1.410s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/collision/arm/link2.stl -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/collision/arm
+[1.410s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/collision/arm/link5.stl -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/collision/arm
+[1.411s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/collision/arm/link1.stl -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/collision/arm
+[1.411s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/collision/arm/link0.stl -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/collision/arm
+[1.412s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual
+[1.412s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/gripper
+[1.412s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/gripper/hand_0.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/gripper
+[1.412s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/gripper/finger_1.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/gripper
+[1.412s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/gripper/hand_1.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/gripper
+[1.412s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/gripper/finger_0.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/gripper
+[1.412s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/body
+[1.412s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/body/body_link0_5.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/body
+[1.412s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/body/body_link0_1.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/body
+[1.412s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/body/body_link0_3.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/body
+[1.412s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/body/body_link0_0.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/body
+[1.412s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/body/body_link0_4.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/body
+[1.413s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/body/body_link0_2.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/body
+[1.413s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.413s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link5_0.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.413s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link5_2.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.413s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link3_2.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.413s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link1_0.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.413s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link0_1.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.413s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link2_2.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.413s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link2_1.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.413s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link2_0.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.413s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link3_1.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.413s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link3_0.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.413s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link7_0.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.414s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link1_1.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.414s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link1_2.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.414s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link4_0.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.414s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link4_2.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.414s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link1_3.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.414s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link0_0.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.414s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link6_0.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.414s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link7_1.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.414s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link5_1.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.414s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link6_1.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.414s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/openarm_mujoco_models/meshes/visual/arm/link4_1.obj -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/models/meshes/visual/arm
+[1.414s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/config
+[1.414s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/config/kinematics.yaml -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/config
+[1.415s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/config/kinematics_link.yaml -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/config
+[1.415s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/config/kinematics_offset.yaml -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/config
+[1.415s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/config/inertials.yaml -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/config
+[1.415s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/config/joint_limits.yaml -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/config
+[1.415s] creating /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/launch
+[1.415s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/launch/demo_complete.launch.py -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/launch
+[1.415s] symbolically linking /home/liu/openarm_ros2_ws/build/openarm_ros2/launch/play_with_camera.launch.py -> /home/liu/openarm_ros2_ws/install/openarm_ros2/share/openarm_ros2/launch
+[1.460s] Invoked command in '/home/liu/openarm_ros2_ws/build/openarm_ros2' returned '0': PYTHONPATH=/home/liu/openarm_ros2_ws/build/openarm_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/liu/openarm_ros2_ws/install/openarm_ros2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/liu/openarm_ros2_ws/build/openarm_ros2/build --no-deps symlink_data

@@ -142,20 +142,30 @@ def main(args=None):
     
     player = MuJoCoPlayerWithCamera()
     
-    # 查找最新的轨迹文件
-    home = Path.home()
-    trajectory_files = list(home.glob('arm_trajectory_*.json'))
-    
-    if not trajectory_files:
-        player.get_logger().error("找不到轨迹文件，请先录制")
-        return
+    try:
+        # 首先尝试使用包内的示例轨迹
+        package_path = get_package_share_directory('openarm_ros2')
+        example_trajectory = os.path.join(package_path, 'data', 'arm_trajectory_example.json')
         
-    # 使用最新的文件
-    latest_file = max(trajectory_files, key=lambda x: x.stat().st_mtime)
-    player.get_logger().info(f"加载轨迹文件: {latest_file}")
-    
-    trajectory = player.load_trajectory(latest_file)
-    
+        if os.path.exists(example_trajectory):
+            player.get_logger().info(f"使用示例轨迹文件: {example_trajectory}")
+            trajectory = player.load_trajectory(example_trajectory)
+        else:
+            # 如果示例不存在，查找用户主目录的最新文件
+            home = Path.home()
+            trajectory_files = list(home.glob('arm_trajectory_*.json'))
+            
+            if not trajectory_files:
+                player.get_logger().error("找不到轨迹文件，请先录制")
+                return
+                
+            # 使用最新的文件
+            latest_file = max(trajectory_files, key=lambda x: x.stat().st_mtime)
+            player.get_logger().info(f"加载轨迹文件: {latest_file}")
+            trajectory = player.load_trajectory(latest_file)
+    except Exception as e:
+        player.get_logger().error(f"加载轨迹失败: {e}")
+        return
     if trajectory:
         player.play_trajectory(trajectory, speed=2.0)
     
